@@ -1,0 +1,390 @@
+{
+  "parameters": 2325629,
+  "training": [
+    {
+      "training_error": 3.4405,
+      "wer": 1.0,
+      "cer": 1.0
+    },
+    {
+      "training_error": 2.7197,
+      "wer": 0.9922,
+      "cer": 0.807
+    },
+    {
+      "training_error": 2.28,
+      "wer": 0.9943,
+      "cer": 0.5976
+    },
+    {
+      "training_error": 1.9365,
+      "wer": 0.9951,
+      "cer": 0.516
+    },
+    {
+      "training_error": 1.7249,
+      "wer": 0.9323,
+      "cer": 0.4723
+    },
+    {
+      "training_error": 1.5663,
+      "wer": 0.9171,
+      "cer": 0.4595
+    },
+    {
+      "training_error": 1.4358,
+      "wer": 0.9135,
+      "cer": 0.4136
+    },
+    {
+      "training_error": 1.3417,
+      "wer": 0.8835,
+      "cer": 0.3919
+    },
+    {
+      "training_error": 1.2517,
+      "wer": 0.8482,
+      "cer": 0.3845
+    },
+    {
+      "training_error": 1.1802,
+      "wer": 0.8552,
+      "cer": 0.3712
+    },
+    {
+      "training_error": 1.103,
+      "wer": 0.8417,
+      "cer": 0.3584
+    },
+    {
+      "training_error": 1.0495,
+      "wer": 0.8392,
+      "cer": 0.353
+    },
+    {
+      "training_error": 0.9977,
+      "wer": 0.8105,
+      "cer": 0.3467
+    },
+    {
+      "training_error": 0.9444,
+      "wer": 0.7941,
+      "cer": 0.3353
+    },
+    {
+      "training_error": 0.9009,
+      "wer": 0.7949,
+      "cer": 0.3266
+    },
+    {
+      "training_error": 0.856,
+      "wer": 0.7912,
+      "cer": 0.3269
+    },
+    {
+      "training_error": 0.8298,
+      "wer": 0.7838,
+      "cer": 0.3207
+    },
+    {
+      "training_error": 0.8107,
+      "wer": 0.7859,
+      "cer": 0.3205
+    },
+    {
+      "training_error": 0.7949,
+      "wer": 0.7867,
+      "cer": 0.3175
+    },
+    {
+      "training_error": 0.7985,
+      "wer": 0.7896,
+      "cer": 0.3185
+    }
+  ],
+  "test_recordings": 1089,
+  "all_test_recordings": {
+    "wer": 0.7716,
+    "cer": 0.3172
+  },
+  "with_a_word_list": {
+    "words": 7230,
+    "wer": 0.6973,
+    "cer": 0.3693
+  },
+  "noise_on_every_fifth_recording": {
+    "own": {
+      "none": {
+        "wer": 0.7525,
+        "cer": 0.3137
+      },
+      "20 dB": {
+        "wer": 0.8488,
+        "cer": 0.4112
+      },
+      "10 dB": {
+        "wer": 0.931,
+        "cer": 0.5499
+      },
+      "5 dB": {
+        "wer": 0.9674,
+        "cer": 0.6139
+      },
+      "0 dB": {
+        "wer": 1.0184,
+        "cer": 0.6713
+      }
+    },
+    "wav2vec": {
+      "none": {
+        "wer": 0.0383,
+        "cer": 0.0116
+      },
+      "20 dB": {
+        "wer": 0.0562,
+        "cer": 0.0177
+      },
+      "10 dB": {
+        "wer": 0.2754,
+        "cer": 0.1298
+      },
+      "5 dB": {
+        "wer": 0.6623,
+        "cer": 0.3966
+      },
+      "0 dB": {
+        "wer": 0.9228,
+        "cer": 0.7404
+      }
+    }
+  },
+  "examples": [
+    [
+      "because you were sleeping instead of conquering the lovely rose princess has become a fiddle without a bow while poor shaggy sits there a cooing dove",
+      "the tons you rustreping in son of clonting to ovely rse prencess was betomos sfil wit o he bol al por a shigisut sar atoig des",
+      "the tons you muttering in son of closing to lovely use princess was becomes soil wit o he boy a for a spirit say along yes"
+    ],
+    [
+      "tom says thanks and looks at hilda and she blushes really",
+      "pomses fank a lutet helbhe and she bushe raly",
+      "horses bank a let here and she bushes ray"
+    ],
+    [
+      "the organization of a society of martian archaeology with anthony lattimer ph d the logical candidate for the chair",
+      "gor temisation of a sesidty of marse nor heelligy whith anpany latamor peage de te loghigal candeded for the chair",
+      "for temptation of a beside of marie nor hellish with many later page de the social wandered for the chair"
+    ],
+    [
+      "then captain burgess cried north his pale face flushing i tell you the boy's blood will be on your head",
+      "thencavtim berg is crigd noth is pil faysflusin i tolliou the boys bludll be oner had",
+      "whenever beg is cried not is pig confusion i rollin the boys bull be one had"
+    ],
+    [
+      "the men appeared robust but heavy fair haired like germans but of pensive mien exiles of a higher scale in the ladder of humanity than the eskimos but i thought much more unhappy since with superior perceptions they are compelled to live within the limits of the polar circle",
+      "the man apeared rol bust but havy there hearei blak jurmans but of pens it min axciles af a hir scal ain the later r umadey int askaos but i fogt much more an happe sans with suparyap preceptions theere compelled the wive within the limts of the porcirpl",
+      "the man appeared roc but but have there here black germans but of pen it in exiles of a his seal in the later a made in asks but i foot much more an happy says with spread reception there compelled the give within the limbs of the social"
+    ]
+  ],
+  "shown": {
+    "number": 338,
+    "truth": "there's a knocker if none of em haven't twisted it off",
+    "letters": [
+      [
+        0.34,
+        "t"
+      ],
+      [
+        0.36,
+        "h"
+      ],
+      [
+        0.4,
+        "e"
+      ],
+      [
+        0.42,
+        "i"
+      ],
+      [
+        0.46,
+        "'"
+      ],
+      [
+        0.48,
+        "s"
+      ],
+      [
+        0.5,
+        " "
+      ],
+      [
+        0.54,
+        "a"
+      ],
+      [
+        0.56,
+        "n"
+      ],
+      [
+        0.6,
+        " "
+      ],
+      [
+        0.64,
+        "n"
+      ],
+      [
+        0.78,
+        "o"
+      ],
+      [
+        0.8,
+        "t"
+      ],
+      [
+        0.84,
+        " "
+      ],
+      [
+        0.86,
+        "t"
+      ],
+      [
+        0.96,
+        "e"
+      ],
+      [
+        0.98,
+        "r"
+      ],
+      [
+        1.72,
+        " "
+      ],
+      [
+        1.8,
+        "i"
+      ],
+      [
+        1.84,
+        "f"
+      ],
+      [
+        1.86,
+        "e"
+      ],
+      [
+        1.96,
+        " "
+      ],
+      [
+        2.0,
+        "n"
+      ],
+      [
+        2.08,
+        "o"
+      ],
+      [
+        2.1,
+        "n"
+      ],
+      [
+        2.14,
+        " "
+      ],
+      [
+        2.18,
+        "a"
+      ],
+      [
+        2.24,
+        " "
+      ],
+      [
+        2.32,
+        "o"
+      ],
+      [
+        2.34,
+        "m"
+      ],
+      [
+        2.6,
+        " "
+      ],
+      [
+        2.68,
+        "h"
+      ],
+      [
+        2.74,
+        "e"
+      ],
+      [
+        2.76,
+        "v"
+      ],
+      [
+        2.84,
+        "e"
+      ],
+      [
+        2.86,
+        "n"
+      ],
+      [
+        2.94,
+        "t"
+      ],
+      [
+        3.0,
+        "w"
+      ],
+      [
+        3.08,
+        "i"
+      ],
+      [
+        3.1,
+        "s"
+      ],
+      [
+        3.16,
+        " "
+      ],
+      [
+        3.2,
+        "t"
+      ],
+      [
+        3.26,
+        "i"
+      ],
+      [
+        3.32,
+        "t"
+      ],
+      [
+        3.38,
+        "e"
+      ],
+      [
+        3.4,
+        "d"
+      ],
+      [
+        3.44,
+        " "
+      ],
+      [
+        3.62,
+        "o"
+      ],
+      [
+        3.64,
+        "f"
+      ]
+    ]
+  }
+}

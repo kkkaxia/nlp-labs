@@ -1,0 +1,651 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct at 7ae5576",
+  "trained_parameters": 540672,
+  "all_parameters": 494573440,
+  "training_entries": 160,
+  "test_entries_of_each_kind": 60,
+  "instruction": {
+    "known_layouts": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.05,
+      "right": {
+        "time": 0.8167,
+        "level": 0.4,
+        "service": 0.95,
+        "code": 0.2667,
+        "seconds": 0.9167
+      },
+      "mistakes": [
+        [
+          "code",
+          "0000",
+          "None",
+          41
+        ],
+        [
+          "level",
+          "warning",
+          "error",
+          8
+        ],
+        [
+          "level",
+          "warning",
+          "WARN",
+          6
+        ],
+        [
+          "time",
+          "0000-00-00 00:00",
+          "00.00.0000 00:00",
+          6
+        ],
+        [
+          "seconds",
+          "00.0",
+          "00",
+          4
+        ],
+        [
+          "level",
+          "info",
+          "warning",
+          4
+        ],
+        [
+          "level",
+          "error",
+          "E",
+          4
+        ],
+        [
+          "code",
+          "000",
+          "None",
+          3
+        ]
+      ],
+      "examples": [
+        [
+          "2026-11-08 02:17 ostrzeżenie reports: saved without changes (code 8160)",
+          "```json\n{\n  \"time\": \"2026-11-08 02:17\",\n  \"level\": \"error\",\n  \"service\": \"reports\",\n  \"code\": null,\n  \"seconds\": null\n}\n```"
+        ],
+        [
+          "stock | błąd | 02.11.2026 13:16 | saved without changes E6607 after 26.0 s",
+          "```json\n{\n  \"time\": \"2026-11-02 13:16\",\n  \"level\": \"error\",\n  \"service\": \"stock\",\n  \"code\": null,\n  \"seconds\": 26\n}\n```"
+        ],
+        [
+          "27.08.2026 23:52, payments, informacja: saved without changes kod 493 po 30.7 s",
+          "```json\n{\n  \"time\": \"2026-08-27 23:52\",\n  \"level\": \"info\",\n  \"service\": \"payments\",\n  \"code\": null,\n  \"seconds\": 30.7\n}\n```"
+        ]
+      ]
+    },
+    "new_layout": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.0,
+      "right": {
+        "time": 0.0,
+        "level": 0.2,
+        "service": 1.0,
+        "code": 0.2667,
+        "seconds": 0.9
+      },
+      "mistakes": [
+        [
+          "time",
+          "0000-00-00 00:00",
+          "0000-00-00T00:00",
+          59
+        ],
+        [
+          "code",
+          "0000",
+          "None",
+          41
+        ],
+        [
+          "level",
+          "warning",
+          "WARNING",
+          9
+        ],
+        [
+          "level",
+          "warning",
+          "W",
+          8
+        ],
+        [
+          "level",
+          "error",
+          "ERR",
+          4
+        ],
+        [
+          "level",
+          "error",
+          "błąd",
+          4
+        ],
+        [
+          "level",
+          "error",
+          "E",
+          4
+        ],
+        [
+          "level",
+          "warning",
+          "ostrzeżenie",
+          4
+        ]
+      ],
+      "examples": [
+        [
+          "level=ERR svc=printer ts=2026-10-03T04:14 msg='retry scheduled' (code 8031) po 26.0 s",
+          "```json\n{\n  \"time\": \"2026-10-03T04:14\",\n  \"level\": \"ERR\",\n  \"service\": \"printer\",\n  \"code\": null,\n  \"seconds\": 26\n}\n```"
+        ],
+        [
+          "level=WARNING svc=menu-api ts=2026-09-01T02:27 msg='queue is full' kod 4258",
+          "```json\n{\n  \"time\": \"2026-09-01T02:27\",\n  \"level\": \"WARNING\",\n  \"service\": \"menu-api\",\n  \"code\": null,\n  \"seconds\": null\n}\n```"
+        ],
+        [
+          "level=[W] svc=loyalty ts=2026-12-23T06:19 msg='retry scheduled' (code 8704) after 58.4 s",
+          "```json\n{\n  \"time\": \"2026-12-23T06:19\",\n  \"level\": \"W\",\n  \"service\": \"loyalty\",\n  \"code\": null,\n  \"seconds\": 58.4\n}\n```"
+        ]
+      ]
+    }
+  },
+  "examples": {
+    "known_layouts": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.2333,
+      "right": {
+        "time": 1.0,
+        "level": 0.3167,
+        "service": 0.9833,
+        "code": 0.7333,
+        "seconds": 0.95
+      },
+      "mistakes": [
+        [
+          "code",
+          "0000",
+          "None",
+          9
+        ],
+        [
+          "level",
+          "warning",
+          "error",
+          7
+        ],
+        [
+          "level",
+          "warning",
+          "warn",
+          6
+        ],
+        [
+          "level",
+          "error",
+          "ERR",
+          6
+        ],
+        [
+          "code",
+          "0000",
+          "E0000",
+          4
+        ],
+        [
+          "level",
+          "info",
+          "informacja",
+          3
+        ],
+        [
+          "level",
+          "error",
+          "ERROR",
+          2
+        ],
+        [
+          "level",
+          "warning",
+          "[W]",
+          2
+        ]
+      ],
+      "examples": [
+        [
+          "2026-11-08 02:17 ostrzeżenie reports: saved without changes (code 8160)",
+          "{\"time\": \"2026-11-08 02:17\", \"level\": \"error\", \"service\": \"reports\", \"code\": 8160, \"seconds\": null}"
+        ],
+        [
+          "stock | błąd | 02.11.2026 13:16 | saved without changes E6607 after 26.0 s",
+          "{\"time\": \"2026-11-02 13:16\", \"level\": \"błąd\", \"service\": \"stock\", \"code\": null, \"seconds\": 26.0}"
+        ],
+        [
+          "27.08.2026 23:52, payments, informacja: saved without changes kod 493 po 30.7 s",
+          "{\"time\": \"2026-08-27 23:52\", \"level\": \"info\", \"service\": \"payments\", \"code\": 493, \"seconds\": 30.7}"
+        ]
+      ]
+    },
+    "new_layout": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.0167,
+      "right": {
+        "time": 0.4833,
+        "level": 0.1333,
+        "service": 1.0,
+        "code": 0.7167,
+        "seconds": 0.9833
+      },
+      "mistakes": [
+        [
+          "time",
+          "0000-00-00 00:00",
+          "0000-00-00T00:00",
+          31
+        ],
+        [
+          "code",
+          "0000",
+          "None",
+          14
+        ],
+        [
+          "level",
+          "warning",
+          "WARNING",
+          9
+        ],
+        [
+          "level",
+          "warning",
+          "W",
+          8
+        ],
+        [
+          "level",
+          "warning",
+          "ostrzeżenie",
+          5
+        ],
+        [
+          "level",
+          "info",
+          "I",
+          5
+        ],
+        [
+          "level",
+          "error",
+          "ERR",
+          4
+        ],
+        [
+          "level",
+          "error",
+          "błąd",
+          4
+        ]
+      ],
+      "examples": [
+        [
+          "level=ERR svc=printer ts=2026-10-03T04:14 msg='retry scheduled' (code 8031) po 26.0 s",
+          "{\"time\": \"2026-10-03T04:14\", \"level\": \"ERR\", \"service\": \"printer\", \"code\": 8031, \"seconds\": 26}"
+        ],
+        [
+          "level=WARNING svc=menu-api ts=2026-09-01T02:27 msg='queue is full' kod 4258",
+          "{\"time\": \"2026-09-01T02:27\", \"level\": \"WARNING\", \"service\": \"menu-api\", \"code\": 4258, \"seconds\": null}"
+        ],
+        [
+          "level=[W] svc=loyalty ts=2026-12-23T06:19 msg='retry scheduled' (code 8704) after 58.4 s",
+          "{\"time\": \"2026-12-23T06:19\", \"level\": \"W\", \"service\": \"loyalty\", \"code\": 8704, \"seconds\": 58.4}"
+        ]
+      ]
+    }
+  },
+  "lora": {
+    "known_layouts": {
+      "valid_json": 1.0,
+      "all_fields_right": 1.0,
+      "right": {
+        "time": 1.0,
+        "level": 1.0,
+        "service": 1.0,
+        "code": 1.0,
+        "seconds": 1.0
+      },
+      "mistakes": [],
+      "examples": [
+        [
+          "2026-11-08 02:17 ostrzeżenie reports: saved without changes (code 8160)",
+          "{\"time\": \"2026-11-08 02:17\", \"level\": \"warning\", \"service\": \"reports\", \"code\": 8160, \"seconds\": null}"
+        ],
+        [
+          "stock | błąd | 02.11.2026 13:16 | saved without changes E6607 after 26.0 s",
+          "{\"time\": \"2026-11-02 13:16\", \"level\": \"error\", \"service\": \"stock\", \"code\": 6607, \"seconds\": 26.0}"
+        ],
+        [
+          "27.08.2026 23:52, payments, informacja: saved without changes kod 493 po 30.7 s",
+          "{\"time\": \"2026-08-27 23:52\", \"level\": \"info\", \"service\": \"payments\", \"code\": 493, \"seconds\": 30.7}"
+        ]
+      ]
+    },
+    "new_layout": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.0,
+      "right": {
+        "time": 0.0,
+        "level": 0.7167,
+        "service": 1.0,
+        "code": 1.0,
+        "seconds": 1.0
+      },
+      "mistakes": [
+        [
+          "time",
+          "0000-00-00 00:00",
+          "0000-00-00T00:00",
+          60
+        ],
+        [
+          "level",
+          "error",
+          "ERR",
+          4
+        ],
+        [
+          "level",
+          "error",
+          "błąd",
+          4
+        ],
+        [
+          "level",
+          "warning",
+          "warn",
+          3
+        ],
+        [
+          "level",
+          "error",
+          "ERROR",
+          3
+        ],
+        [
+          "level",
+          "info",
+          "informacja",
+          2
+        ],
+        [
+          "level",
+          "warning",
+          "WARNING",
+          1
+        ]
+      ],
+      "examples": [
+        [
+          "level=ERR svc=printer ts=2026-10-03T04:14 msg='retry scheduled' (code 8031) po 26.0 s",
+          "{\"time\": \"2026-10-03T04:14\", \"level\": \"ERR\", \"service\": \"printer\", \"code\": 8031, \"seconds\": 26.0}"
+        ],
+        [
+          "level=WARNING svc=menu-api ts=2026-09-01T02:27 msg='queue is full' kod 4258",
+          "{\"time\": \"2026-09-01T02:27\", \"level\": \"warning\", \"service\": \"menu-api\", \"code\": 4258, \"seconds\": null}"
+        ],
+        [
+          "level=[W] svc=loyalty ts=2026-12-23T06:19 msg='retry scheduled' (code 8704) after 58.4 s",
+          "{\"time\": \"2026-12-23T06:19\", \"level\": \"warning\", \"service\": \"loyalty\", \"code\": 8704, \"seconds\": 58.4}"
+        ]
+      ]
+    },
+    "training_error": [
+      0.2232,
+      0.2726,
+      0.2798,
+      0.166,
+      0.1025,
+      0.0381,
+      0.0546,
+      0.0445,
+      0.046,
+      0.033,
+      0.022,
+      0.0424,
+      0.0023,
+      0.0536,
+      0.0145,
+      0.0027,
+      0.0232,
+      0.009,
+      0.0072,
+      0.0038,
+      0.0033,
+      0.0039,
+      0.0036,
+      0.001,
+      0.0004,
+      0.0021,
+      0.0022,
+      0.0033,
+      0.0021,
+      0.0008,
+      0.0007,
+      0.0005,
+      0.0458,
+      0.0004,
+      0.0007,
+      0.0004,
+      0.0003,
+      0.0004,
+      0.0002,
+      0.0005,
+      0.0001,
+      0.0001,
+      0.0004,
+      0.0006,
+      0.0008,
+      0.0004,
+      0.0003,
+      0.0003,
+      0.0001,
+      0.0003,
+      0.0002,
+      0.0003,
+      0.0002,
+      0.0003,
+      0.0001,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0009,
+      0.0002,
+      0.0003,
+      0.0002,
+      0.0003,
+      0.0003,
+      0.0001,
+      0.0002,
+      0.0006,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0002,
+      0.0003,
+      0.0004,
+      0.0001,
+      0.0004,
+      0.0001,
+      0.0002,
+      0.0001
+    ]
+  },
+  "lora_times": {
+    "known_layouts": {
+      "valid_json": 1.0,
+      "all_fields_right": 1.0,
+      "right": {
+        "time": 1.0,
+        "level": 1.0,
+        "service": 1.0,
+        "code": 1.0,
+        "seconds": 1.0
+      },
+      "mistakes": [],
+      "examples": [
+        [
+          "2026-11-08 02:17 ostrzeżenie reports: saved without changes (code 8160)",
+          "{\"time\": \"2026-11-08 02:17\", \"level\": \"warning\", \"service\": \"reports\", \"code\": 8160, \"seconds\": null}"
+        ],
+        [
+          "stock | błąd | 02.11.2026 13:16 | saved without changes E6607 after 26.0 s",
+          "{\"time\": \"2026-11-02 13:16\", \"level\": \"error\", \"service\": \"stock\", \"code\": 6607, \"seconds\": 26.0}"
+        ],
+        [
+          "27.08.2026 23:52, payments, informacja: saved without changes kod 493 po 30.7 s",
+          "{\"time\": \"2026-08-27 23:52\", \"level\": \"info\", \"service\": \"payments\", \"code\": 493, \"seconds\": 30.7}"
+        ]
+      ]
+    },
+    "new_layout": {
+      "valid_json": 1.0,
+      "all_fields_right": 0.8333,
+      "right": {
+        "time": 1.0,
+        "level": 0.8333,
+        "service": 1.0,
+        "code": 1.0,
+        "seconds": 1.0
+      },
+      "mistakes": [
+        [
+          "level",
+          "error",
+          "ERR",
+          4
+        ],
+        [
+          "level",
+          "warning",
+          "warn",
+          3
+        ],
+        [
+          "level",
+          "error",
+          "błąd",
+          2
+        ],
+        [
+          "level",
+          "info",
+          "informacja",
+          1
+        ]
+      ],
+      "examples": [
+        [
+          "level=ERR svc=printer ts=2026-10-03T04:14 msg='retry scheduled' (code 8031) po 26.0 s",
+          "{\"time\": \"2026-10-03 04:14\", \"level\": \"ERR\", \"service\": \"printer\", \"code\": 8031, \"seconds\": 26.0}"
+        ],
+        [
+          "level=WARNING svc=menu-api ts=2026-09-01T02:27 msg='queue is full' kod 4258",
+          "{\"time\": \"2026-09-01 02:27\", \"level\": \"warning\", \"service\": \"menu-api\", \"code\": 4258, \"seconds\": null}"
+        ],
+        [
+          "level=[W] svc=loyalty ts=2026-12-23T06:19 msg='retry scheduled' (code 8704) after 58.4 s",
+          "{\"time\": \"2026-12-23 06:19\", \"level\": \"warning\", \"service\": \"loyalty\", \"code\": 8704, \"seconds\": 58.4}"
+        ]
+      ]
+    },
+    "training_error": [
+      0.2392,
+      0.2688,
+      0.25,
+      0.1642,
+      0.0912,
+      0.0401,
+      0.0508,
+      0.0395,
+      0.0389,
+      0.0226,
+      0.0152,
+      0.0142,
+      0.0015,
+      0.0534,
+      0.0016,
+      0.0285,
+      0.0169,
+      0.0088,
+      0.0056,
+      0.0214,
+      0.0053,
+      0.0031,
+      0.0222,
+      0.0025,
+      0.0009,
+      0.0057,
+      0.0076,
+      0.0012,
+      0.0068,
+      0.0028,
+      0.0017,
+      0.0025,
+      0.0027,
+      0.0007,
+      0.0021,
+      0.0024,
+      0.0009,
+      0.002,
+      0.0005,
+      0.0006,
+      0.0003,
+      0.0003,
+      0.0004,
+      0.0003,
+      0.0002,
+      0.0002,
+      0.0003,
+      0.0001,
+      0.0001,
+      0.0003,
+      0.0001,
+      0.0001,
+      0.0002,
+      0.0004,
+      0.0001,
+      0.0002,
+      0.0002,
+      0.0001,
+      0.0002,
+      0.0003,
+      0.0001,
+      0.0001,
+      0.0003,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0001,
+      0.0002,
+      0.0001,
+      0.0003,
+      0.0003,
+      0.0002,
+      0.0002,
+      0.0005,
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  }
+}

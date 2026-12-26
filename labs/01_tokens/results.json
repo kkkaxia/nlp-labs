@@ -1,0 +1,79 @@
+{
+  "articles": {
+    "en": 30,
+    "pl": 30
+  },
+  "characters": {
+    "en": 8247,
+    "pl": 8804
+  },
+  "vocabulary_of_words": {
+    "en": 339,
+    "pl": 435
+  },
+  "unknown_words_in_new_articles": {
+    "en": 0.2906,
+    "pl": 0.4306
+  },
+  "articles_recovered_exactly": {
+    "words": {
+      "en": 0.0,
+      "pl": 0.0
+    },
+    "byte_pairs": {
+      "en": 1.0,
+      "pl": 1.0
+    }
+  },
+  "tokens_of_all_articles": {
+    "gpt2": {
+      "en": 1520,
+      "pl": 4642
+    },
+    "cl100k_base": {
+      "en": 1520,
+      "pl": 3204
+    },
+    "o200k_base": {
+      "en": 1519,
+      "pl": 2673
+    }
+  },
+  "polish_to_english": {
+    "gpt2": 3.0539,
+    "cl100k_base": 2.1079,
+    "o200k_base": 1.7597
+  },
+  "own_encoder_tokens_of_new_articles": {
+    "trained_on_en": {
+      "en": 896,
+      "pl": 2098
+    },
+    "trained_on_pl": {
+      "en": 1790,
+      "pl": 911
+    }
+  },
+  "first_merges": {
+    "en": [
+      " t",
+      " a",
+      "on",
+      " o",
+      "he",
+      "in",
+      " an",
+      "ti"
+    ],
+    "pl": [
+      "ni",
+      " p",
+      "ra",
+      " w",
+      "ie",
+      "ow",
+      "ł",
+      "cz"
+    ]
+  }
+}
