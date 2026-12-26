@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlplabs"
+version = "1.0.0"
+description = "Eight natural language processing labs, from tokens and n-grams to fine-tuning, speech recognition and speech synthesis"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+  "matplotlib>=3.9",
+  "numpy>=2.0",
+  "scikit-learn>=1.5",
+  "sklearn-crfsuite>=0.5",
+  "soundfile>=0.13",
+  "tiktoken>=0.8",
+  "torch>=2.5",
+  "torchaudio>=2.5",
+]
+
+[project.optional-dependencies]
+models = ["accelerate>=1.0", "transformers>=4.51"]
+voice = ["coqui-tts[codec]>=0.29", "librosa>=0.10", "transformers>=4.51"]
+dev = ["ipykernel>=6", "jiwer>=3", "librosa>=0.10", "nbmake>=1.5", "pytest>=8", "ruff>=0.9", "sacrebleu>=2.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nlplabs = ["fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["SIM905"]  # long lists of words are easier to read as one text

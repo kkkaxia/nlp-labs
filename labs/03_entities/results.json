@@ -1,0 +1,131 @@
+{
+  "training_tickets": 201,
+  "test_tickets_of_every_layout": 300,
+  "results": {
+    "regular expression": {
+      "form": {
+        "found": 1.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 1.0
+      },
+      "letter": {
+        "found": 0.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.0
+      },
+      "note": {
+        "found": 0.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.0
+      }
+    },
+    "logistic regression, forms": {
+      "form": {
+        "found": 0.8949,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.4267
+      },
+      "letter": {
+        "found": 0.5751,
+        "hidden_for_nothing": 0.1385,
+        "tickets_without_a_leak": 0.0
+      },
+      "note": {
+        "found": 0.7629,
+        "hidden_for_nothing": 0.1955,
+        "tickets_without_a_leak": 0.09
+      }
+    },
+    "logistic regression, 3 layouts, al. and pl.": {
+      "form": {
+        "found": 0.9551,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.78
+      },
+      "letter": {
+        "found": 0.911,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.5667
+      },
+      "note": {
+        "found": 0.9282,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.64
+      }
+    },
+    "CRF, forms": {
+      "form": {
+        "found": 1.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 1.0
+      },
+      "letter": {
+        "found": 0.8567,
+        "hidden_for_nothing": 0.277,
+        "tickets_without_a_leak": 0.7667
+      },
+      "note": {
+        "found": 0.2044,
+        "hidden_for_nothing": 0.1005,
+        "tickets_without_a_leak": 0.12
+      }
+    },
+    "CRF, 3 layouts": {
+      "form": {
+        "found": 1.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 1.0
+      },
+      "letter": {
+        "found": 0.9334,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.55
+      },
+      "note": {
+        "found": 0.9503,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.8733
+      }
+    },
+    "CRF, 3 layouts, al. and pl.": {
+      "form": {
+        "found": 1.0,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 1.0
+      },
+      "letter": {
+        "found": 0.9872,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.9533
+      },
+      "note": {
+        "found": 0.9761,
+        "hidden_for_nothing": 0.0,
+        "tickets_without_a_leak": 0.9133
+      }
+    }
+  },
+  "left_by_crf_with_3_layouts": {
+    "al": 93,
+    "pl": 74,
+    "Stępień": 26,
+    "Adam": 10,
+    "Racławickie": 7
+  },
+  "left_by_the_best_crf": {
+    "Stępień": 33,
+    "Adam": 10,
+    "Julia": 7,
+    "Michał": 7,
+    "Robert": 4,
+    "Halina": 4,
+    "Wieczorek": 3,
+    "Irena": 3,
+    "Paweł": 1
+  },
+  "examples": {
+    "form": "Zgłoszenie H311: [hidden]. Urządzenie: piekarnik Kenwood Compact. Opis: zostawia zacieki.",
+    "letter": "Dzień dobry, nazywam się [hidden]. Piszę o usterce: czajnik Miele C3 gubi wodę od wtorku. Adres: [hidden].",
+    "note": "zmywarka Kenwood PI 640 przecieka i zalewa blat, proszę oddzwonić. [hidden] ([hidden])."
+  }
+}

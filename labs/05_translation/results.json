@@ -1,0 +1,424 @@
+{
+  "training_pairs": 28384,
+  "new_sentences": 1407,
+  "vocabulary": {
+    "english": 4651,
+    "polish": 7904
+  },
+  "without_attention": {
+    "parameters": 6167008,
+    "training_error": [
+      5.3948,
+      3.5171,
+      2.8381,
+      2.3942,
+      2.0644,
+      1.8211,
+      1.6342,
+      1.4991,
+      1.3968,
+      1.3287,
+      1.2884,
+      1.2702
+    ],
+    "seen": {
+      "chrf": 0.5365,
+      "exactly_right": 0.2513,
+      "with_an_unknown_word": 0.3993,
+      "chrf_by_length": {
+        "up to 4": 0.5652,
+        "5 to 7": 0.5306,
+        "8 and more": 0.4555
+      },
+      "sentences_by_length": {
+        "up to 4": 531,
+        "5 to 7": 841,
+        "8 and more": 128
+      },
+      "examples": [
+        [
+          "You would have liked it.",
+          "<unk> to zrobić .",
+          "lubiłbyś to ."
+        ],
+        [
+          "I haven't done that!",
+          "nie skończyłem tego !",
+          "nie zrobiłam tego !"
+        ],
+        [
+          "I am warming myself by the fireplace.",
+          "<unk> się <unk> przez <unk> .",
+          "ogrzewam się przy kominku ."
+        ],
+        [
+          "They paid separately.",
+          "oni <unk> .",
+          "zapłacili , każde za siebie ."
+        ],
+        [
+          "Push!",
+          "<unk> !",
+          "pchaj !"
+        ],
+        [
+          "That's good, isn't it?",
+          "to jest dobry , prawda ?",
+          "tak dobrze , czyż nie ?"
+        ],
+        [
+          "You're ambitious.",
+          "jesteś ambitny .",
+          "jesteś ambitny ."
+        ],
+        [
+          "You're prisoners.",
+          "jesteś <unk> .",
+          "jesteście więźniami ."
+        ],
+        [
+          "Tom donated three paintings to the museum.",
+          "tom <unk> się <unk> na <unk> .",
+          "tom podarował muzeum trzy obrazy ."
+        ],
+        [
+          "This is totally reasonable.",
+          "to jest rozsądna cena .",
+          "jest to całkowicie uzasadnione ."
+        ]
+      ]
+    },
+    "new": {
+      "chrf": 0.302,
+      "exactly_right": 0.0348,
+      "with_an_unknown_word": 0.5807,
+      "chrf_by_length": {
+        "up to 4": 0.3103,
+        "5 to 7": 0.3028,
+        "8 and more": 0.2677
+      },
+      "sentences_by_length": {
+        "up to 4": 459,
+        "5 to 7": 819,
+        "8 and more": 129
+      },
+      "examples": [
+        [
+          "He scarpered.",
+          "on <unk> .",
+          "zmył się ."
+        ],
+        [
+          "The sun shines also at night.",
+          "słońce <unk> się w nocy .",
+          "słońce świeci także nocą ."
+        ],
+        [
+          "She gave me several books.",
+          "dała mi kilka książek .",
+          "dała mi kilka książek ."
+        ],
+        [
+          "Tom and I work together.",
+          "tom i ja razem razem .",
+          "ja i tom pracujemy razem ."
+        ],
+        [
+          "There will be difficulties.",
+          "będzie <unk> .",
+          "będą trudności ."
+        ],
+        [
+          "I often have bad dreams.",
+          "często często mam słodkie .",
+          "często miewam koszmary ."
+        ],
+        [
+          "Will he be able to catch the train?",
+          "czy on będzie na <unk> ?",
+          "czy on będzie wstanie złapać pociąg ?"
+        ],
+        [
+          "Finland is a Nordic country.",
+          "to jest <unk> <unk> .",
+          "finlandia jest krajem nordyckim ."
+        ],
+        [
+          "The road curves gently towards the west.",
+          "<unk> <unk> <unk> <unk> w <unk> <unk> .",
+          "droga skręca łagodnie na zachód ."
+        ],
+        [
+          "Tom has had a lot to drink.",
+          "tom ma dużo czasu na ryby .",
+          "tom miał sporo do wypicia ."
+        ]
+      ]
+    }
+  },
+  "with_attention": {
+    "parameters": 6298336,
+    "training_error": [
+      5.3119,
+      3.549,
+      2.7703,
+      2.2699,
+      1.9035,
+      1.6407,
+      1.4413,
+      1.2882,
+      1.176,
+      1.1027,
+      1.0579,
+      1.0368
+    ],
+    "seen": {
+      "chrf": 0.6141,
+      "exactly_right": 0.318,
+      "with_an_unknown_word": 0.326,
+      "chrf_by_length": {
+        "up to 4": 0.64,
+        "5 to 7": 0.6094,
+        "8 and more": 0.538
+      },
+      "sentences_by_length": {
+        "up to 4": 531,
+        "5 to 7": 841,
+        "8 and more": 128
+      },
+      "examples": [
+        [
+          "You would have liked it.",
+          "<unk> to .",
+          "lubiłbyś to ."
+        ],
+        [
+          "I haven't done that!",
+          "nie <unk> tego !",
+          "nie zrobiłam tego !"
+        ],
+        [
+          "I am warming myself by the fireplace.",
+          "<unk> się z <unk> .",
+          "ogrzewam się przy kominku ."
+        ],
+        [
+          "They paid separately.",
+          "zapłacili , proszę .",
+          "zapłacili , każde za siebie ."
+        ],
+        [
+          "Push!",
+          "<unk> !",
+          "pchaj !"
+        ],
+        [
+          "That's good, isn't it?",
+          "to dobry , prawda ?",
+          "tak dobrze , czyż nie ?"
+        ],
+        [
+          "You're ambitious.",
+          "jesteś ambitny .",
+          "jesteś ambitny ."
+        ],
+        [
+          "You're prisoners.",
+          "jesteś <unk> .",
+          "jesteście więźniami ."
+        ],
+        [
+          "Tom donated three paintings to the museum.",
+          "tom <unk> trzy <unk> do muzeum .",
+          "tom podarował muzeum trzy obrazy ."
+        ],
+        [
+          "This is totally reasonable.",
+          "to jest uzasadnione .",
+          "jest to całkowicie uzasadnione ."
+        ]
+      ]
+    },
+    "new": {
+      "chrf": 0.3773,
+      "exactly_right": 0.0704,
+      "with_an_unknown_word": 0.4655,
+      "chrf_by_length": {
+        "up to 4": 0.3873,
+        "5 to 7": 0.3782,
+        "8 and more": 0.3358
+      },
+      "sentences_by_length": {
+        "up to 4": 459,
+        "5 to 7": 819,
+        "8 and more": 129
+      },
+      "examples": [
+        [
+          "He scarpered.",
+          "<unk> .",
+          "zmył się ."
+        ],
+        [
+          "The sun shines also at night.",
+          "słońce <unk> się w nocy .",
+          "słońce świeci także nocą ."
+        ],
+        [
+          "She gave me several books.",
+          "dała mi kilka książek .",
+          "dała mi kilka książek ."
+        ],
+        [
+          "Tom and I work together.",
+          "tom i ja wspólnie razem .",
+          "ja i tom pracujemy razem ."
+        ],
+        [
+          "There will be difficulties.",
+          "będzie <unk> .",
+          "będą trudności ."
+        ],
+        [
+          "I often have bad dreams.",
+          "często mam złe sny .",
+          "często miewam koszmary ."
+        ],
+        [
+          "Will he be able to catch the train?",
+          "czy on będzie mógł iść do pociągu ?",
+          "czy on będzie wstanie złapać pociąg ?"
+        ],
+        [
+          "Finland is a Nordic country.",
+          "finlandia jest <unk> kraj .",
+          "finlandia jest krajem nordyckim ."
+        ],
+        [
+          "The road curves gently towards the west.",
+          "droga <unk> <unk> <unk> .",
+          "droga skręca łagodnie na zachód ."
+        ],
+        [
+          "Tom has had a lot to drink.",
+          "tom miał dużo <unk> do picia .",
+          "tom miał sporo do wypicia ."
+        ]
+      ]
+    }
+  },
+  "attention": {
+    "english": [
+      "i",
+      "really",
+      "want",
+      "to",
+      "go",
+      "home",
+      "now",
+      ".",
+      "end"
+    ],
+    "polish": [
+      "naprawdę",
+      "chcę",
+      "teraz",
+      "iść",
+      "do",
+      "domu",
+      ".",
+      "end"
+    ],
+    "weights": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0001,
+        0.9997,
+        0.0,
+        0.0,
+        0.0,
+        0.0002,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0002,
+        0.0,
+        0.0024,
+        0.0041,
+        0.0021,
+        0.9894,
+        0.0,
+        0.0016
+      ],
+      [
+        0.0,
+        0.0002,
+        0.0001,
+        0.0643,
+        0.2156,
+        0.0221,
+        0.0159,
+        0.0001,
+        0.6817
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0001,
+        0.0002,
+        0.0816,
+        0.0004,
+        0.0004,
+        0.9173
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9891,
+        0.0003,
+        0.0,
+        0.0105
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.001,
+        0.0068,
+        0.009,
+        0.0,
+        0.0002,
+        0.983
+      ],
+      [
+        0.0,
+        0.0,
+        0.0001,
+        0.0001,
+        0.0004,
+        0.0014,
+        0.0,
+        0.9977,
+        0.0002
+      ]
+    ]
+  },
+  "words_written_looking_at_the_end_mark": 0.4121
+}
